@@ -12,6 +12,11 @@ const Home = () => {
   const [task_id, settask_id] = useState(null)
   useEffect(() => {
    if(!uploadedImage) return;
+   
+   // Reset states when new image is uploaded
+   setEnhancedImage(null);
+   setError(null);
+   
    const upload=async()=>{
    try{
 const formData=new FormData()
