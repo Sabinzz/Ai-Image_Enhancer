@@ -8,7 +8,7 @@ const Home = () => {
   const [enhancedImage, setEnhancedImage] = useState(null)
  
   const BASE_URL = "https://techhk.aoscdn.com/";
-  const API_KEY="wxnsvxozlw728fgwz"
+  const API_KEY=import.meta.env.VITE_API_KEY
   const [task_id, settask_id] = useState(null)
   useEffect(() => {
    if(!uploadedImage) return;
